@@ -1,91 +1,142 @@
-# 👋 Hola, soy Miguel Antonio Valdez Solis
+# 👋 Hi, I'm Miguel Antonio Valdez Solis
 
-### Software Engineer | Full Stack Developer
+### Software Engineer | Backend Engineering • Software Architecture • Distributed Systems
 
-Building scalable web & mobile solutions with Angular, Flutter, NestJS and PostgreSQL.
+I build software that solves real-world engineering problems through thoughtful architecture, scalable backend systems, and modern web and mobile development.
 
----
-
-## 🚀 Sobre mí
-
-Soy estudiante de Ingeniería Mecatrónica con experiencia en el desarrollo de aplicaciones web, móviles y sistemas empresariales.
-
-He participado en proyectos de facturación electrónica integrados con SIFEN, sistemas de gestión empresarial, aplicaciones de reservas y desarrollo web corporativo, utilizando tecnologías modernas y arquitecturas escalables.
-
-Actualmente me enfoco en:
-
-- Desarrollo Full Stack
-- Desarrollo Backend con NestJS
-- Arquitectura basada en Microservicios
-- APIs REST
-- Aplicaciones Móviles con Flutter
-- Cloud Computing (Azure & AWS)
+My interests go beyond implementing features—I enjoy understanding **why architectural decisions are made**, evaluating engineering trade-offs, and designing systems that remain maintainable, secure, and scalable as business requirements evolve.
 
 ---
 
-## 💻 Tecnologías
+# 🚀 About Me
 
-### Frontend
-Angular • React • Astro • HTML5 • CSS3 • TypeScript • JavaScript
+I'm a Software Engineer with professional experience developing enterprise web and mobile applications.
+
+Throughout my career, I've worked on electronic invoicing systems integrated with Paraguay's **SIFEN**, enterprise management platforms, reservation systems, and cloud-based business applications.
+
+Outside of my professional work, I build **engineering case studies** that explore software architecture, distributed systems, and system design through practical implementations. Rather than focusing solely on technologies, these projects document the reasoning behind architectural decisions, compare alternative approaches, and analyze their trade-offs.
+
+I believe software engineering is about understanding problems first—and choosing the right solution for the context.
+
+---
+
+# 🎯 Engineering Interests
+
+- Software Architecture
+- Backend Engineering
+- Distributed Systems
+- System Design
+- Event-Driven Architectures
+- Offline-First Systems
+- Authentication & Identity
+- Cloud Computing
+- Security Engineering
+
+---
+
+# 🛠️ Technologies
 
 ### Backend
-NestJS • Node.js • REST APIs • Microservices
 
-### Mobile
-Flutter • Kotlin • Android SDK
+- NestJS
+- Node.js
+- REST APIs
+- Microservices
 
-### Databases
-PostgreSQL • MySQL • SQLite • NoSQL
+### Frontend & Mobile
 
-### Cloud
-Microsoft Azure • Azure ARM Templates • AWS S3 • AWS Serverless
+- Angular
+- Flutter
+- Kotlin
 
-### Languages
-TypeScript • JavaScript • Kotlin • C# • Python • C++ • SQL
+### Data & Messaging
 
-### Tools
-Git • GitHub • VS Code
+- PostgreSQL
+- MySQL
+- SQLite
+- Redis
+- RabbitMQ
 
----
+### Cloud & Infrastructure
 
-## 🏗️ Experiencia Destacada
-
-- Facturación Electrónica integrada con SIFEN
-- Sistemas Empresariales
-- Arquitecturas de Microservicios
-- APIs REST
-- Aplicaciones Web y Móviles
-- Sincronización Online/Offline
-- Desarrollo de Software Escalable
+- Docker
+- Microsoft Azure
+- AWS
 
 ---
 
-## 📚 Certificaciones y Formación
+# 📚 Featured Engineering Portfolio
 
-- Microsoft Azure Administrator (AZ-104) – En progreso
-- Azure ARM Templates
-- Software Testing Fundamentals
-- AWS Serverless
-- JavaScript & Node.js
-- NGINX Web Server
+I maintain a public repository of **software engineering case studies**, where I explore real-world engineering challenges through architectural analysis, implementation, and technical documentation.
 
----
+Current topics include:
 
-## 🌐 Proyectos
+- 🔐 Authentication Architecture
+- 🏛️ Monolith vs. Microservices
+- 📱 Offline-First Systems
+- 🛰️ Distributed Synchronization
+- 📨 Event-Driven Architectures
+- ☁️ Scalable Backend Systems
 
-🔹 Sistema de Facturación Electrónica (SIFEN)  
-🔹 Sistema de Gestión Ganadera  
-🔹 Sistema de Reserva de Citas para Restaurante  
-🔹 Sitio Web Corporativo NBConta
+Explore the portfolio here:
 
----
+👉 **Software Engineering Portfolio**
 
-## 📫 Contacto
-
-📍 Capiatá, Paraguay
-
-📧 migueval123solis@gmail.com
+https://github.com/migueval/software-engineering
 
 ---
 
-> "Building software that solves real-world business problems."
+# 💼 Professional Experience
+
+I've contributed to projects involving:
+
+- Electronic Invoicing integrated with Paraguay's **SIFEN**
+- Enterprise Resource Management Systems
+- Reservation Platforms
+- Corporate Websites
+- REST APIs
+- Mobile Applications
+- Cloud Deployments
+
+---
+
+# 📖 Currently Learning
+
+I'm continuously expanding my knowledge in:
+
+- Software Architecture
+- Distributed Systems
+- Cloud Architecture
+- System Design
+- Microsoft Azure
+- AWS
+
+---
+
+# 🤝 Let's Connect
+
+📍 Paraguay
+
+📧 **Email:** migueval123solis@gmail.com
+
+💼 **LinkedIn**
+
+https://www.linkedin.com/in/miguel-valdez-5b9995156
+
+🐙 **GitHub**
+
+https://github.com/migueval
+
+---
+
+# 📈 GitHub Philosophy
+
+I don't use GitHub only as a place to host code.
+
+I use it to document engineering decisions, compare architectural approaches, and share practical implementations that can help other developers understand not only **how** software is built, but also **why** certain solutions are chosen.
+
+My goal is to continuously build a collection of engineering case studies covering backend engineering, software architecture, distributed systems, mobile engineering, and cloud-native applications.
+
+---
+
+> **"Software engineering isn't about choosing the most complex architecture. It's about understanding the problem, evaluating trade-offs, and designing the solution that best fits the context."**
