@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Miguel Antonio Valdez Solis
 
-### Software Engineer | Backend Engineering • Software Architecture • Distributed Systems
+### Software Architect & Backend Engineer | Distributed Systems • Offline-First • Cloud
 
 I build software that solves real-world engineering problems through thoughtful architecture, scalable backend systems, and modern web and mobile development.
 
@@ -10,7 +10,7 @@ My interests go beyond implementing features—I enjoy understanding **why archi
 
 # 🚀 About Me
 
-I'm a Software Engineer with professional experience developing enterprise web and mobile applications.
+I'm a Software Architect and Backend Engineer with professional experience developing enterprise web and mobile applications.
 
 Throughout my career, I've worked on electronic invoicing systems integrated with Paraguay's **SIFEN**, enterprise management platforms, reservation systems, and cloud-based business applications.
 
@@ -22,46 +22,28 @@ I believe software engineering is about understanding problems first—and choos
 
 # 🎯 Engineering Interests
 
-- Software Architecture
+- Software Architecture & System Design
 - Backend Engineering
-- Distributed Systems
-- System Design
+- Distributed Systems & Offline-First Architectures
 - Event-Driven Architectures
-- Offline-First Systems
-- Authentication & Identity
-- Cloud Computing
-- Security Engineering
+- Authentication & Security Engineering
+- Cloud Computing (Azure / AWS)
 
 ---
 
 # 🛠️ Technologies
 
-### Backend
-
-- NestJS
-- Node.js
-- REST APIs
-- Microservices
-
-### Frontend & Mobile
-
-- Angular
-- Flutter
-- Kotlin
+### Backend & Architecture
+- NestJS • Node.js • Java • Spring Boot • REST APIs • Microservices
 
 ### Data & Messaging
-
-- PostgreSQL
-- MySQL
-- SQLite
-- Redis
-- RabbitMQ
+- PostgreSQL • MySQL • SQLite • Redis • RabbitMQ
 
 ### Cloud & Infrastructure
+- Docker • Microsoft Azure (AZ-104) • AWS • Linux
 
-- Docker
-- Microsoft Azure
-- AWS
+### Frontend & Mobile
+- Angular • Flutter • Kotlin • Astro
 
 ---
 
@@ -71,18 +53,14 @@ I maintain a public repository of **software engineering case studies**, where I
 
 Current topics include:
 
-- 🔐 Authentication Architecture
+- 🔐 [Authentication Architecture](https://github.com/migueval/software-engineering)
 - 🏛️ Monolith vs. Microservices
-- 📱 Offline-First Systems
-- 🛰️ Distributed Synchronization
+- 📱 Offline-First Systems & Resilience
+- 🛰️ Distributed Synchronization Engine
 - 📨 Event-Driven Architectures
 - ☁️ Scalable Backend Systems
 
-Explore the portfolio here:
-
-👉 **Software Engineering Portfolio**
-
-https://github.com/migueval/software-engineering
+👉 **Explore the full portfolio:** [github.com/migueval/software-engineering](https://github.com/migueval/software-engineering)
 
 ---
 
@@ -91,41 +69,22 @@ https://github.com/migueval/software-engineering
 I've contributed to projects involving:
 
 - Electronic Invoicing integrated with Paraguay's **SIFEN**
-- Enterprise Resource Management Systems
-- Reservation Platforms
-- Corporate Websites
-- REST APIs
-- Mobile Applications
-- Cloud Deployments
-
----
-
-# 📖 Currently Learning
-
-I'm continuously expanding my knowledge in:
-
-- Software Architecture
-- Distributed Systems
-- Cloud Architecture
-- System Design
-- Microsoft Azure
-- AWS
+- Offline-First Cattle Management Systems for remote environments
+- Enterprise Resource Management & Reservation Platforms
+- Robust REST APIs & Enterprise System Integrations
+- Mobile Applications & Cloud Deployments
 
 ---
 
 # 🤝 Let's Connect
 
-📍 Paraguay
+📍 **Location:** Spain (Upcoming Relocation) / Paraguay
 
-📧 **Email:** migueval123solis@gmail.com
+📧 **Email:** [migueval123solis@gmail.com](mailto:migueval123solis@gmail.com)
 
-💼 **LinkedIn**
+💼 **LinkedIn:** [linkedin.com/in/miguel-valdez-5b9995156](https://www.linkedin.com/in/miguel-valdez-5b9995156)
 
-https://www.linkedin.com/in/miguel-valdez-5b9995156
-
-🐙 **GitHub**
-
-https://github.com/migueval
+🐙 **GitHub:** [github.com/migueval](https://github.com/migueval)
 
 ---
 
